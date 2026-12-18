@@ -13,7 +13,7 @@ import (
 )
 
 // Software version defaults to the value below but is overridden by the compiler in Makefile.
-var version = "dev-edge"
+var version = "dev"
 
 // The dnstap UNIX socket path and HTTP webserver port.
 var sockPath, webPort string
